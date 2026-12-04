@@ -1,0 +1,143 @@
+<!-- Verify KYB phone flow: GST file, optional second document, then the done screen. -->
+<div class="stage">
+  <div class="phone">
+    <div class="status-bar" aria-hidden="true">
+      <span>5:13</span>
+      <span>70%</span>
+    </div>
+
+    <div class="body">
+      <h1>Verify Your KYB</h1>
+      <ol class="stepper">
+        @for (step of steps(); track step.label) {
+          <li class="step" [class.is-done]="step.state === 'done'" [class.is-current]="step.state === 'current'">
+            <span class="dot">
+              @if (step.state === 'done') {
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.2 6.4 11 12.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              }
+            </span>
+            <span>{{ step.label }}</span>
+          </li>
+        }
+      </ol>
+
+      @if (screen() === 'done') {
+        <section class="done">
+          <h2>Verify KYC is done</h2>
+          <p>GST certificate · {{ gstFile()?.name }}</p>
+          @if (!skippedSecondDocument()) {
+            <p>{{ documentTypeLabel() }} · {{ secondFile()?.name }}</p>
+          } @else {
+            <p>No second business document.</p>
+          }
+          <p class="quiet">Next in the journey is Address and e-mandate. That step is not on these screens.</p>
+          <a class="btn btn-primary btn-block" routerLink="/applications">Back to applications</a>
+          <button type="button" class="btn btn-text" (click)="restart()">Replace documents</button>
+        </section>
+      } @else if (screen() === 'second') {
+        <form class="form" (submit)="$event.preventDefault(); continueSecond()">
+          <p class="lead">Please upload your business registration document</p>
+          <label class="field">
+            <span id="doc-type-label">Document Type</span>
+            <button
+              type="button"
+              class="select"
+              aria-haspopup="listbox"
+              [attr.aria-expanded]="typeMenuOpen()"
+              (click)="typeMenuOpen.update((open) => !open)"
+            >
+              {{ documentTypeLabel() }}
+            </button>
+            @if (typeMenuOpen()) {
+              <button type="button" class="dismiss" aria-label="Close document types" (click)="typeMenuOpen.set(false)"></button>
+              <ul class="menu" role="listbox" aria-labelledby="doc-type-label">
+                @for (option of documentTypes; track option.id) {
+                  <li>
+                    <button
+                      type="button"
+                      role="option"
+                      [attr.aria-selected]="documentType() === option.id"
+                      (click)="pickType(option.id)"
+                    >
+                      {{ option.label }}
+                    </button>
+                  </li>
+                }
+              </ul>
+            }
+          </label>
+          <label class="field">
+            Document number
+            <input [value]="documentNumber()" (input)="onNumber($event)" autocomplete="off" />
+          </label>
+          <div class="drop" [class.is-filled]="secondFile()">
+            @if (secondFile(); as file) {
+              <span class="file-icon is-ready" aria-hidden="true"></span>
+              <strong>{{ file.name }}</strong>
+              <span class="size">{{ formatFileSize(file.size) }}</span>
+              <button type="button" class="change" (click)="secondInput.click()">Change File</button>
+            } @else {
+              <span class="file-icon" aria-hidden="true"></span>
+              <strong>Select file to upload</strong>
+              <span class="size">JPG, PNG or PDF, up to 2.5 MB</span>
+              <button type="button" class="select-file" (click)="secondInput.click()">Select</button>
+            }
+            <input #secondInput class="file-input" type="file" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf" (change)="onFile($event, 'second')" />
+          </div>
+          @if (fileError()) {
+            <p class="error" role="alert">{{ fileError() }}</p>
+          }
+          <button class="btn btn-primary btn-block continue" type="submit" [disabled]="!secondDocumentReady()">Continue</button>
+        </form>
+      } @else {
+        <section class="form">
+          <p class="lead">Please upload your business registration document</p>
+          <label class="field">
+            Document Type
+            <input value="GST Certificate" readonly />
+          </label>
+          <label class="field">
+            Document number
+            <input value="06AAGCL3497D1Z9" readonly />
+          </label>
+          <div class="drop" [class.is-filled]="gstFile()">
+            @if (gstFile(); as file) {
+              <span class="file-icon is-ready" aria-hidden="true"></span>
+              <strong>{{ file.name }}</strong>
+              <span class="size">{{ formatFileSize(file.size) }}</span>
+              <button type="button" class="change" (click)="gstInput.click()">Change File</button>
+            } @else {
+              <span class="file-icon" aria-hidden="true"></span>
+              <strong>Select file to upload</strong>
+              <span class="size">JPG, PNG or PDF, up to 2.5 MB</span>
+              <button type="button" class="select-file" (click)="gstInput.click()">Select</button>
+            }
+            <input #gstInput class="file-input" type="file" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf" (change)="onFile($event, 'gst')" />
+          </div>
+          @if (fileError()) {
+            <p class="error" role="alert">{{ fileError() }}</p>
+          }
+          <button type="button" class="btn btn-primary btn-block continue" [disabled]="!gstFile()" (click)="continueGst()">Continue</button>
+        </section>
+      }
+
+      <p class="secure">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.2" y="7" width="9.6" height="6.2" rx="1.2" fill="none" stroke="currentColor"/><path d="M5.2 7V5.2a2.8 2.8 0 0 1 5.6 0V7" fill="none" stroke="currentColor"/></svg>
+        Your information is secure
+      </p>
+    </div>
+
+    @if (screen() === 'prompt') {
+      <div class="sheet-backdrop">
+        <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="second-doc-title">
+          <span class="folder" aria-hidden="true"></span>
+          <h2 id="second-doc-title">Do you have second business document?</h2>
+          <button type="button" class="btn btn-primary btn-block" (click)="uploadSecond()">Upload Second Document</button>
+          <button type="button" class="link" (click)="skipSecond()">Skip &amp; Proceed</button>
+        </div>
+      </div>
+    }
+
+    <div class="home-bar" aria-hidden="true"></div>
+  </div>
+</div>

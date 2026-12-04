@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DMI Finance desk</title>
+    <style>
+      :root {
+        --ink: #1c2430;
+        --muted: #5c6775;
+        --line: #e4e1da;
+        --paper: #f7f5f1;
+        --blue: #1f4fd6;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font: 17px/1.55 "Iowan Old Style", Palatino, Georgia, serif;
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 56px 28px 96px;
+      }
+      header h1 {
+        margin: 0 0 8px;
+        font-size: 34px;
+        font-weight: 600;
+        letter-spacing: -0.03em;
+      }
+      header p.lead {
+        margin: 0;
+        max-width: 38em;
+        color: var(--muted);
+      }
+      .facts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 22px;
+        margin: 28px 0 8px;
+        padding: 14px 0;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        font: 13px/1.4 ui-sans-serif, system-ui, sans-serif;
+        color: var(--muted);
+      }
+      .facts b { color: var(--ink); font-weight: 600; }
+      h2 {
+        margin: 56px 0 8px;
+        font-size: 24px;
+        letter-spacing: -0.02em;
+      }
+      h3 {
+        margin: 28px 0 6px;
+        font-size: 18px;
+      }
+      p { margin: 0 0 12px; }
+      figure {
+        margin: 18px 0 8px;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: white;
+      }
+      figcaption {
+        margin-top: 8px;
+        font: 13px/1.4 ui-sans-serif, system-ui, sans-serif;
+        color: var(--muted);
+      }
+      ul { margin: 8px 0 16px; padding-left: 1.2em; }
+      li { margin: 4px 0; }
+      code, pre {
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 13.5px;
+      }
+      code {
+        background: #efece6;
+        padding: 1px 5px;
+        border-radius: 4px;
+      }
+      pre {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 16px 18px;
+        overflow: auto;
+        line-height: 1.45;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0 20px;
+        font: 14.5px/1.45 ui-sans-serif, system-ui, sans-serif;
+      }
+      th, td {
+        text-align: left;
+        vertical-align: top;
+        padding: 8px 12px 8px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      th { color: var(--muted); font-weight: 600; width: 34%; }
+      a { color: var(--blue); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>DMI Finance desk</h1>
+        <p class="lead">
+          One Angular app, three screens, one header. They are separate jobs, not steps in one flow.
+          Opening the site lands on Applications. An unknown URL does the same.
+        </p>
+      </header>
+
+      <div class="facts">
+        <span><b>Angular</b> 22.3</span>
+        <span><b>TypeScript</b> 6</span>
+        <span><b>RxJS</b> 7.8</span>
+        <span><b>Standalone</b> components</span>
+        <span><b>Zoneless</b></span>
+        <span><b>Tests</b> Vitest</span>
+      </div>
+
+      <h2>Applications</h2>
+      <p>
+        The loan book. The page asks <code>/api/applications</code> for 18 files. While that is in flight the summary and the cards are skeletons. If the API is down, the page says the list could not be loaded and offers Retry.
+      </p>
+      <figure>
+        <img src="screens/applications.png" alt="Applications list with 18 files, pipeline of 3.79 crore, and approval rate 27.8 percent" />
+        <figcaption>Applications. The strip is the full book. The cards follow the filters.</figcaption>
+      </figure>
+      <p>The strip does not follow the filters.</p>
+      <ul>
+        <li><b>Applications</b> is how many files are on the book. 18.</li>
+        <li><b>In pipeline</b> is the rupee total of Pending and Under Review. Approved and Rejected are already decided. ₹3,79,20,000.</li>
+        <li><b>Approval rate</b> is approved divided by every file, one decimal. 5 of 18 is 27.8%.</li>
+      </ul>
+      <p>
+        Status, loan type, and sort run in the browser. Clear filters shows up once a status or a type is set. Sorting does not count as a filter. There is no Business file that is also Rejected, so that pair shows an empty list while the strip stays on the full book.
+      </p>
+
+      <h3>Opening a file</h3>
+      <p>
+        Click a card and a panel comes in from the right. The list stays behind it. On a narrow screen the panel takes the full width. Close it with the button, the dimmed area, or Escape. Tab stays inside the panel.
+      </p>
+      <figure>
+        <img src="screens/loan-panel.png" alt="Priya Sharma's file open in the right panel, credit score 724, status Under Review" />
+        <figcaption>Priya Sharma, LA-2024-0041. Personal, ₹4,50,000, Pune, score 724, Good.</figcaption>
+      </figure>
+      <p>
+        The score is a semicircle from 300 to 900. Under 580 is Poor, under 670 Fair, under 740 Good, under 800 Very good, and 800 or more is Excellent.
+      </p>
+      <p>
+        <b>Move this file to</b> opens on the current status. Update status stays off until a different status is chosen. Picking one asks for a confirmation. Confirm changes the card, the strip, and the filters for this browser session only. Nothing is written back to the API. Refresh loads the server list again.
+      </p>
+
+      <h2>Verify KYB</h2>
+      <p>
+        A phone screen for business documents. On a desktop it sits in a phone frame. Under 640px the frame goes away and the page fills the screen. Basic details and Loan offers are already done. This screen is the Verify KYC step. Address and Sign agreement are shown ahead and are not built.
+      </p>
+      <figure>
+        <img src="screens/kyb.png" alt="KYB phone screen asking for a GST certificate" />
+        <figcaption>GST certificate. Continue stays off until a valid file is chosen.</figcaption>
+      </figure>
+      <p>
+        Document type is fixed as GST Certificate. The number is fixed as 06AAGCL3497D1Z9. The file must be a JPG, PNG, or PDF, up to 2.5 MB. A Word file says “Use a JPG, PNG, or PDF.” A larger file says “That file is over 2.5 MB.” A bad file does not wipe one that was already accepted.
+      </p>
+      <p>
+        After Continue, the page asks if there is a second business document. Skip finishes the step. Upload opens a second form: Udyam (the default), Shop &amp; Establishment, Business/Trade License, FSSAI, or Import Export Certificate. The number starts as UDYAM-YY-02-1234567 and can be edited. Continue needs 8 characters and a valid file.
+      </p>
+      <p>
+        The last screen says Verify KYC is done and lists what was uploaded. Back to applications leaves. Replace documents starts again at the GST screen. Nothing here is sent to the API.
+      </p>
+
+      <h2>Dashboard</h2>
+      <p>
+        The leads desk. The page asks <code>/api/leads</code> for 250 leads and counts them. The numbers on the cards are not typed in. Search sits in the header and only on this screen.
+      </p>
+      <figure>
+        <img src="screens/dashboard.png" alt="Leads dashboard with four stage cards and the Lead Submitted table" />
+        <figcaption>Opens on Lead Submitted, 36 leads, 9 rows a page.</figcaption>
+      </figure>
+      <p>Four cards, one radio. The table shows that stage only. The 12 stages add up to 250.</p>
+      <table>
+        <tr><th>Green</th><td>Pending for Submission, Lead Submitted, Declupe Pass</td></tr>
+        <tr><th>Purple</th><td>Decision Trigger Initiate, Decision Approved, Offer Accepted</td></tr>
+        <tr><th>Slate</th><td>KYC Approved, Mandate Registered, Agreement Signed</td></tr>
+        <tr><th>Rose</th><td>Agreement Signed, Disbursement Initiated, Disbursement</td></tr>
+      </table>
+      <p>
+        Declupe is the spelling on the source screens. The two Agreement Signed rows are different stages.
+      </p>
+      <p>
+        Columns are name, lead id, creation date, and status. Status is the lead’s own status, separate from the stage: Pending, Active, Rejected, Disbursed. Rows are newest first. The footer reads “Showing 1 to 9 of N”.
+      </p>
+      <p>
+        The header search matches name or lead id. It waits 250ms after the last letter, then updates the table. A newer phrase replaces one that was still waiting. It does not call the API again. Apply Filter is status checkboxes plus a from and to date. Clear, inside that panel, resets the checkboxes and the dates. It leaves the header search and the selected stage alone. Download writes <code>leads.csv</code> for every lead that matches, not just the nine rows on the page.
+      </p>
+
+      <h2>How the app is put together</h2>
+      <p>
+        There is no NgModule. Each screen is a standalone component, and the route downloads it only when that URL is opened. Applications does not pull in KYB or the dashboard.
+      </p>
+      <p>
+        Change detection is zoneless. <code>provideZonelessChangeDetection()</code> is in <code>app.config.ts</code>, next to the router and <code>provideHttpClient(withFetch())</code>. Values the screen has to notice are signals. Lists that are derived from those signals are <code>computed</code>. Components use OnPush.
+      </p>
+      <p>
+        The two lists are a plain <code>http.get()</code> in <code>ngOnInit</code>. The response is written into a signal. RxJS is used in one place: the dashboard search. The header writes a signal on every key. The dashboard turns that signal into a stream, waits 250ms, skips repeats, and <code>switchMap</code> keeps the latest text.
+      </p>
+      <table>
+        <tr><th>Routing</th><td><code>loadComponent</code> for <code>/applications</code>, <code>/kyb</code>, <code>/dashboard</code>. <code>''</code> and unknown paths go to applications.</td></tr>
+        <tr><th>Templates</th><td><code>@if</code>, <code>@for</code>, and <code>@let</code>. The loan panel takes the file with <code>input.required</code> and sends the new status out with <code>output</code>.</td></tr>
+        <tr><th>HTTP</th><td>Dev server proxies <code>/api</code> to json-server on port 3000 and strips the prefix. The API waits 350ms so the skeletons are visible.</td></tr>
+        <tr><th>Forms</th><td>Native <code>select</code>, checkboxes, and dates. The KYB type list is a small custom listbox on that screen only.</td></tr>
+        <tr><th>Format</th><td><code>Intl</code> with <code>en-IN</code> for rupees, dates, percent, and phone.</td></tr>
+        <tr><th>Tests</th><td><code>npm test</code> runs Vitest through the Angular builder. Book math, lead filtering and CSV, KYB file rules, the status button, focus trap, and the error sentence.</td></tr>
+      </table>
+
+      <h2>Folders</h2>
+      <pre>src/app/
+  app.ts                 top bar and the router outlet
+  app.config.ts          zoneless, router, HTTP
+  app.routes.ts          the three lazy routes
+  features/loan-tracker/ list, filters, summary, the file panel, credit score
+  features/kyb/          the phone flow and the file rules
+  features/leads/        stage cards, table, search, CSV
+  shared/                header, search text, empty state, confirm dialog,
+                         rupee and date formatting, focus trap, load error
+src/styles/              colours, buttons, fields, page frame, skeletons
+db/db.json               the book the API serves
+db/leads.csv             the same leads, for Excel
+scripts/seed.mjs         rebuilds that book
+scripts/dev.mjs          starts the app and the API together</pre>
+
+      <h2>Run</h2>
+      <pre>npm install
+npm run dev</pre>
+      <p>
+        The app is at <a href="http://localhost:4200/applications">localhost:4200</a>. The API is at port 3000. <code>npm test</code> runs the checks. <code>npm run seed</code> writes <code>db/db.json</code> again from a fixed seed, so the 18 files and 250 leads come back the same.
+      </p>
+    </main>
+  </body>
+</html>

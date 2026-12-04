@@ -1,0 +1,5 @@
+/* Makes the shell fill the screen. */
+:host {
+  display: block;
+  min-height: 100dvh;
+}

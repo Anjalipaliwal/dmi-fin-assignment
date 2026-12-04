@@ -1,0 +1,68 @@
+<!-- Detail panel for the selected loan. -->
+<div class="backdrop" (click)="closed.emit()"></div>
+<aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+  <header>
+    <div>
+      <p class="id">{{ loan().id }}</p>
+      <h2 id="drawer-title">{{ loan().applicantName }}</h2>
+    </div>
+    <button type="button" class="btn btn-ghost" data-autofocus (click)="closed.emit()" aria-label="Close application">
+      Close
+    </button>
+  </header>
+
+  <div class="identity">
+    <p class="amount num">{{ formatRupees(loan().amount) }}</p>
+    <p>{{ loan().loanType }} · {{ loan().city }}</p>
+    <span class="pill" [attr.data-status]="loan().status">{{ loan().status }}</span>
+  </div>
+
+  <app-credit-score [score]="loan().creditScore" />
+
+  <dl>
+    <div><dt>Applied</dt><dd>{{ formatDate(loan().appliedDate) }}</dd></div>
+    <div><dt>Tenure</dt><dd>{{ formatTenure(loan().tenureMonths) }}</dd></div>
+    <div><dt>Purpose</dt><dd>{{ loan().purpose }}</dd></div>
+    <div><dt>Employment</dt><dd>{{ loan().employment }}</dd></div>
+    <div><dt>Phone</dt><dd>{{ formatPhone(loan().phone) }}</dd></div>
+    <div><dt>Assigned to</dt><dd>{{ loan().assignedTo }}</dd></div>
+    <div class="wide"><dt>Remarks</dt><dd>{{ loan().remarks }}</dd></div>
+  </dl>
+
+  <form class="update" (submit)="$event.preventDefault(); askToUpdate()">
+    <label class="field">
+      Move this file to
+      <select class="control" data-status-select (change)="pickStatus(selectValue($event))">
+        @for (status of statuses; track status) {
+          <option [value]="status" [selected]="chosenStatus() === status">{{ status }}</option>
+        }
+      </select>
+    </label>
+    <button type="submit" class="btn btn-primary" [disabled]="chosenStatus() === loan().status">Update status</button>
+    <p class="note">
+      @if (chosenStatus() === loan().status) {
+        This file is already {{ loan().status }}. Choose another status to update it.
+      } @else {
+        Update will show {{ chosenStatus() }} on this screen only.
+      }
+    </p>
+  </form>
+</aside>
+
+@if (showConfirm()) {
+  <app-confirm-dialog
+    title="Update status"
+    [body]="
+      'Move ' +
+      loan().id +
+      ' from ' +
+      loan().status +
+      ' to ' +
+      chosenStatus() +
+      '? This change stays on this screen only.'
+    "
+    confirmLabel="Update status"
+    (confirmed)="confirm()"
+    (dismissed)="cancel()"
+  />
+}

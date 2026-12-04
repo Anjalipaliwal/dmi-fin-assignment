@@ -1,0 +1,34 @@
+/* Dimmed page behind the confirmation. */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgb(18 24 32 / 42%);
+}
+
+.dialog {
+  width: min(420px, 100%);
+  padding: 18px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  font-size: 18px;
+}
+
+p {
+  margin-top: 8px;
+  color: var(--ink-soft);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}

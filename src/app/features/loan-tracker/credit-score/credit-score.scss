@@ -1,0 +1,38 @@
+/* Credit score semicircle and its caption. */
+.gauge {
+  position: relative;
+  width: min(240px, 100%);
+  margin: 0;
+}
+
+svg { display: block; width: 100%; }
+
+.track, .value {
+  fill: none;
+  stroke-width: 12;
+  stroke-linecap: round;
+}
+
+.track { stroke: #e6ebf1; }
+
+.value { stroke: var(--blue); }
+
+.gauge[data-tone='poor'] .value { stroke: #c24545; }
+.gauge[data-tone='fair'] .value { stroke: #d4880f; }
+.gauge[data-tone='good'] .value { stroke: #2f6fe0; }
+.gauge[data-tone='very-good'] .value { stroke: #1f9d6a; }
+.gauge[data-tone='excellent'] .value { stroke: #0f7a4a; }
+
+figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+strong { font-size: 28px; line-height: 1; }
+
+span { color: var(--ink-soft); font-size: 13px; }

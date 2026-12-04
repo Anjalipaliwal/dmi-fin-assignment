@@ -1,0 +1,120 @@
+/* Summary strip, filters, and loan cards. */
+.strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.cell { padding: 14px 16px; }
+
+.cell + .cell { border-left: 1px solid var(--line); }
+
+.label {
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.value {
+  margin-top: 4px;
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.hint {
+  margin-top: 2px;
+  color: var(--ink-soft);
+  font-size: 12px;
+}
+
+.cell.skeleton { min-height: 74px; }
+
+.match {
+  margin-top: 8px;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.bar .field { width: 210px; }
+
+.bar .btn-text {
+  align-self: center;
+  height: 38px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards > li {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 92px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: white;
+  text-align: left;
+  contain: layout style;
+}
+
+.card:hover { border-color: #c5ceda; }
+
+.card.is-selected {
+  border-color: var(--blue);
+  box-shadow: inset 3px 0 0 var(--blue);
+}
+
+.top, .bottom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.name { font-weight: 650; }
+
+.amount {
+  margin-left: auto;
+  font-weight: 650;
+}
+
+.bottom {
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.date { margin-left: auto; }
+
+@media (max-width: 680px) {
+  .strip { grid-template-columns: 1fr; }
+  .cell + .cell { border-left: 0; border-top: 1px solid var(--line); }
+  .bar .field { width: 100%; }
+}
+
+@media (max-width: 560px) {
+  .bottom { flex-wrap: wrap; }
+  .date { margin-left: 0; }
+}

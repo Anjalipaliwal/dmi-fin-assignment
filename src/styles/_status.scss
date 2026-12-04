@@ -1,0 +1,31 @@
+/* Coloured status pill used on loan cards and the open file. */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #eef1f5;
+  color: var(--ink);
+}
+
+.pill[data-status='Pending'] {
+  color: #9a5b09;
+  background: #fff3e2;
+}
+
+.pill[data-status='Under Review'] {
+  color: #1d4eae;
+  background: var(--blue-soft);
+}
+
+.pill[data-status='Approved'] {
+  color: #0f7a45;
+  background: #e6f6ee;
+}
+
+.pill[data-status='Rejected'] {
+  color: #b42318;
+  background: #fdeceb;
+}

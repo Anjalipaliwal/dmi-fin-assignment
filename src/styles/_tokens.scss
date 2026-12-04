@@ -1,0 +1,28 @@
+/* Colour and type variables used by every screen. */
+:root {
+  --ink: #1c2430;
+  --ink-soft: #5d6978;
+  --line: #e4e8ee;
+  --paper: #f4f6f8;
+  --white: #ffffff;
+  --blue: #1f4fd6;
+  --blue-deep: #173fae;
+  --blue-soft: #eaf0fc;
+  --green: #1f8f68;
+  --purple: #5b4fc7;
+  --slate: #3c4656;
+  --rose: #d97888;
+  --pending: #d97706;
+  --active: #1f4fd6;
+  --rejected: #d14343;
+  --approved: #17875a;
+  --shadow: 0 10px 30px rgb(22 32 48 / 6%);
+  --font: 'Avenir Next', 'Segoe UI', 'Helvetica Neue', sans-serif;
+  --radius: 10px;
+  --page-width: 1120px;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.45;
+}

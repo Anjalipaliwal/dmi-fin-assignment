@@ -1,0 +1,28 @@
+/* Empty and error message block. */
+:host {
+  display: block;
+}
+
+.empty {
+  padding: 28px 20px;
+  border: 1px dashed #cfd6e0;
+  border-radius: var(--radius);
+  background: white;
+}
+
+h2 {
+  font-size: 18px;
+}
+
+p {
+  max-width: 52ch;
+  margin-top: 6px;
+  color: var(--ink-soft);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}

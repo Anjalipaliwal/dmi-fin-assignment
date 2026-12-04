@@ -1,0 +1,24 @@
+<!-- Credit-score semicircle. 300 is empty and 900 is full. -->
+<figure class="gauge" [attr.data-tone]="band().tone">
+  <svg
+    viewBox="0 0 200 118"
+    role="meter"
+    aria-valuemin="300"
+    aria-valuemax="900"
+    [attr.aria-valuenow]="score()"
+    [attr.aria-valuetext]="score() + ', ' + band().label"
+  >
+    <path class="track" pathLength="100" d="M16 104 A84 84 0 0 1 184 104" />
+    <path
+      class="value"
+      pathLength="100"
+      d="M16 104 A84 84 0 0 1 184 104"
+      stroke-dasharray="100"
+      [attr.stroke-dashoffset]="unfilled()"
+    />
+  </svg>
+  <figcaption>
+    <strong class="num">{{ score() }}</strong>
+    <span>{{ band().label }}</span>
+  </figcaption>
+</figure>

@@ -1,0 +1,120 @@
+<!-- Applications screen: summary, filters, cards, and the open-file drawer. -->
+<main class="page">
+  <header class="page-head">
+    <div>
+      <h1>Applications</h1>
+    </div>
+    <button type="button" class="btn btn-ghost" (click)="load()" [disabled]="refreshing()">
+      Refresh
+    </button>
+  </header>
+
+  @if (loading()) {
+    <section class="strip" aria-label="Book summary" aria-busy="true">
+      <div class="cell skeleton"></div>
+      <div class="cell skeleton"></div>
+      <div class="cell skeleton"></div>
+    </section>
+    <div class="cards" aria-hidden="true">
+      @for (item of skeletonCards; track item) {
+        <div class="skeleton skeleton-row"></div>
+      }
+    </div>
+  } @else if (loadError(); as message) {
+    <app-empty-state title="Applications did not load" [body]="message">
+      <button type="button" class="btn btn-primary" (click)="load()">Retry</button>
+    </app-empty-state>
+  } @else {
+    <section class="strip" aria-label="Book summary">
+      <div class="cell">
+        <p class="label">Applications</p>
+        <p class="value num">{{ summary().total }}</p>
+        <p class="hint">on file</p>
+      </div>
+      <div class="cell">
+        <p class="label">In pipeline</p>
+        <p class="value num">{{ formatRupees(summary().pipelineAmount) }}</p>
+        <p class="hint">pending + under review</p>
+      </div>
+      <div class="cell">
+        <p class="label">Approval rate</p>
+        <p class="value num">{{ formatPercent(summary().approvalRate) }}</p>
+        <p class="hint">approved ÷ all files</p>
+      </div>
+    </section>
+    @if (hasFilters()) {
+      <p class="match" aria-live="polite">{{ filteredLoans().length }} of {{ summary().total }} match the filters.</p>
+    }
+
+    <div class="bar">
+      <label class="field">
+        Status
+        <select class="control" (change)="statusFilter.set(selectValue($event))">
+          <option value="all" [selected]="statusFilter() === 'all'">All statuses</option>
+          @for (status of loanStatuses; track status) {
+            <option [value]="status" [selected]="statusFilter() === status">{{ status }}</option>
+          }
+        </select>
+      </label>
+      <label class="field">
+        Loan type
+        <select class="control" (change)="typeFilter.set(selectValue($event))">
+          <option value="all" [selected]="typeFilter() === 'all'">All types</option>
+          @for (type of loanTypes; track type) {
+            <option [value]="type" [selected]="typeFilter() === type">{{ type }}</option>
+          }
+        </select>
+      </label>
+      <label class="field">
+        Sort
+        <select class="control" (change)="sort.set(selectValue($event))">
+          <option value="applied-desc" [selected]="sort() === 'applied-desc'">Newest applied</option>
+          <option value="applied-asc" [selected]="sort() === 'applied-asc'">Oldest applied</option>
+          <option value="amount-desc" [selected]="sort() === 'amount-desc'">Amount, high to low</option>
+          <option value="amount-asc" [selected]="sort() === 'amount-asc'">Amount, low to high</option>
+        </select>
+      </label>
+      @if (hasFilters()) {
+        <button type="button" class="btn btn-text" (click)="clearFilters()">Clear filters</button>
+      }
+    </div>
+
+    @if (filteredLoans().length === 0) {
+      <app-empty-state title="No applications in this cut" [body]="emptyMessage()">
+        <button type="button" class="btn btn-primary" (click)="clearFilters()">Clear filters</button>
+      </app-empty-state>
+    } @else {
+      <ul class="cards">
+        @for (loan of filteredLoans(); track loan.id) {
+          <li>
+            <button
+              type="button"
+              class="card"
+              [class.is-selected]="loan.id === selectedLoanId()"
+              (click)="open(loan.id)"
+              [attr.aria-pressed]="loan.id === selectedLoanId()"
+            >
+              <span class="top">
+                <span class="name">{{ loan.applicantName }}</span>
+                <span class="amount num">{{ formatRupees(loan.amount) }}</span>
+              </span>
+              <span class="bottom">
+                <span>{{ loan.loanType }}</span>
+                <span class="pill" [attr.data-status]="loan.status">{{ loan.status }}</span>
+                <span class="date">Applied {{ formatDate(loan.appliedDate) }}</span>
+              </span>
+            </button>
+          </li>
+        }
+      </ul>
+    }
+  }
+</main>
+
+@if (selectedLoan(); as loan) {
+  <app-selected-loan
+    [loan]="loan"
+    (closed)="close()"
+    (statusApplied)="applyStatus(loan.id, $event)"
+  />
+}

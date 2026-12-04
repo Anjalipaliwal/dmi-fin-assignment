@@ -1,0 +1,2294 @@
+{
+  "applications": [
+    {
+      "id": "LA-2024-0041",
+      "applicantName": "Priya Sharma",
+      "loanType": "Personal",
+      "amount": 450000,
+      "status": "Under Review",
+      "appliedDate": "2024-11-03",
+      "creditScore": 724,
+      "assignedTo": "Rahul Menon",
+      "remarks": "Salary slips for October are still outstanding.",
+      "city": "Pune",
+      "phone": "9845012341",
+      "tenureMonths": 36,
+      "purpose": "Medical expenses",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0038",
+      "applicantName": "Arvind Kapoor",
+      "loanType": "Home",
+      "amount": 6200000,
+      "status": "Pending",
+      "appliedDate": "2024-10-18",
+      "creditScore": 781,
+      "assignedTo": "Sneha Iyer",
+      "remarks": "Valuation visit is booked for 21 November.",
+      "city": "Bengaluru",
+      "phone": "9880122104",
+      "tenureMonths": 240,
+      "purpose": "Purchase of a flat",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0022",
+      "applicantName": "Meera Nair",
+      "loanType": "Business",
+      "amount": 1800000,
+      "status": "Approved",
+      "appliedDate": "2024-09-02",
+      "creditScore": 802,
+      "assignedTo": "Rahul Menon",
+      "remarks": "Current account credits and GST returns tie out.",
+      "city": "Kochi",
+      "phone": "9744120098",
+      "tenureMonths": 48,
+      "purpose": "Working capital",
+      "employment": "Self-employed"
+    },
+    {
+      "id": "LA-2024-0019",
+      "applicantName": "Imran Qureshi",
+      "loanType": "Personal",
+      "amount": 250000,
+      "status": "Rejected",
+      "appliedDate": "2024-08-21",
+      "creditScore": 612,
+      "assignedTo": "Anjali Deshpande",
+      "remarks": "Fixed obligations take the file over the FOIR cap.",
+      "city": "Hyderabad",
+      "phone": "9030011288",
+      "tenureMonths": 24,
+      "purpose": "Home renovation",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0044",
+      "applicantName": "Lakshmi Venkatesh",
+      "loanType": "Home",
+      "amount": 8750000,
+      "status": "Under Review",
+      "appliedDate": "2024-11-12",
+      "creditScore": 756,
+      "assignedTo": "Vikram Sethi",
+      "remarks": "Legal is waiting on the society share certificate.",
+      "city": "Chennai",
+      "phone": "9840099112",
+      "tenureMonths": 300,
+      "purpose": "Builder floor",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0048",
+      "applicantName": "Rohan Desai",
+      "loanType": "Business",
+      "amount": 3200000,
+      "status": "Pending",
+      "appliedDate": "2024-11-20",
+      "creditScore": 698,
+      "assignedTo": "Sneha Iyer",
+      "remarks": "GST returns for FY24 were requested from the CA.",
+      "city": "Ahmedabad",
+      "phone": "9825003341",
+      "tenureMonths": 36,
+      "purpose": "Equipment purchase",
+      "employment": "Self-employed"
+    },
+    {
+      "id": "LA-2024-0014",
+      "applicantName": "Fatima Sheikh",
+      "loanType": "Personal",
+      "amount": 175000,
+      "status": "Approved",
+      "appliedDate": "2024-07-30",
+      "creditScore": 741,
+      "assignedTo": "Anjali Deshpande",
+      "remarks": "Existing customer. Top-up sits inside policy.",
+      "city": "Nagpur",
+      "phone": "9923011456",
+      "tenureMonths": 18,
+      "purpose": "Education",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0011",
+      "applicantName": "Kabir Malhotra",
+      "loanType": "Home",
+      "amount": 4500000,
+      "status": "Rejected",
+      "appliedDate": "2024-06-14",
+      "creditScore": 640,
+      "assignedTo": "Vikram Sethi",
+      "remarks": "The property sits in a restricted municipal zone.",
+      "city": "Gurugram",
+      "phone": "9810077120",
+      "tenureMonths": 180,
+      "purpose": "Resale purchase",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0040",
+      "applicantName": "Ananya Iyer",
+      "loanType": "Personal",
+      "amount": 600000,
+      "status": "Under Review",
+      "appliedDate": "2024-11-01",
+      "creditScore": 733,
+      "assignedTo": "Rahul Menon",
+      "remarks": "Bureau address does not match the office visit.",
+      "city": "Mysuru",
+      "phone": "9741102284",
+      "tenureMonths": 48,
+      "purpose": "Wedding",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0033",
+      "applicantName": "Suresh Babu",
+      "loanType": "Business",
+      "amount": 950000,
+      "status": "Approved",
+      "appliedDate": "2024-10-05",
+      "creditScore": 768,
+      "assignedTo": "Sneha Iyer",
+      "remarks": "Udyam certificate was checked on the portal.",
+      "city": "Coimbatore",
+      "phone": "9843017765",
+      "tenureMonths": 36,
+      "purpose": "Inventory",
+      "employment": "Self-employed"
+    },
+    {
+      "id": "LA-2024-0051",
+      "applicantName": "Neha Kulkarni",
+      "loanType": "Personal",
+      "amount": 320000,
+      "status": "Pending",
+      "appliedDate": "2024-11-25",
+      "creditScore": 705,
+      "assignedTo": "Anjali Deshpande",
+      "remarks": "Key fact statement is with the customer for e-sign.",
+      "city": "Mumbai",
+      "phone": "9833120455",
+      "tenureMonths": 36,
+      "purpose": "Consumer durables",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0036",
+      "applicantName": "Harpreet Singh",
+      "loanType": "Business",
+      "amount": 5400000,
+      "status": "Under Review",
+      "appliedDate": "2024-10-28",
+      "creditScore": 688,
+      "assignedTo": "Vikram Sethi",
+      "remarks": "Current account credits are thin in Q2.",
+      "city": "Ludhiana",
+      "phone": "9815012390",
+      "tenureMonths": 60,
+      "purpose": "Workshop expansion",
+      "employment": "Self-employed"
+    },
+    {
+      "id": "LA-2024-0028",
+      "applicantName": "Divya Menon",
+      "loanType": "Home",
+      "amount": 2900000,
+      "status": "Approved",
+      "appliedDate": "2024-09-19",
+      "creditScore": 815,
+      "assignedTo": "Rahul Menon",
+      "remarks": "Sanctioned at 8.65 percent for 20 years.",
+      "city": "Thiruvananthapuram",
+      "phone": "9746093312",
+      "tenureMonths": 240,
+      "purpose": "Plot and construction",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0007",
+      "applicantName": "Aditya Joshi",
+      "loanType": "Personal",
+      "amount": 90000,
+      "status": "Rejected",
+      "appliedDate": "2024-05-11",
+      "creditScore": 548,
+      "assignedTo": "Anjali Deshpande",
+      "remarks": "Score is below the program cut-off of 650.",
+      "city": "Indore",
+      "phone": "9893012244",
+      "tenureMonths": 12,
+      "purpose": "Personal expenses",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0049",
+      "applicantName": "Ritu Agarwal",
+      "loanType": "Home",
+      "amount": 7100000,
+      "status": "Pending",
+      "appliedDate": "2024-11-22",
+      "creditScore": 772,
+      "assignedTo": "Sneha Iyer",
+      "remarks": "Builder NOC is not on the file yet.",
+      "city": "Noida",
+      "phone": "9810457781",
+      "tenureMonths": 240,
+      "purpose": "Under-construction flat",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0042",
+      "applicantName": "Mohammed Irfan",
+      "loanType": "Business",
+      "amount": 2100000,
+      "status": "Under Review",
+      "appliedDate": "2024-11-08",
+      "creditScore": 711,
+      "assignedTo": "Vikram Sethi",
+      "remarks": "Co-applicant KYC is still in transit.",
+      "city": "Jaipur",
+      "phone": "9929013348",
+      "tenureMonths": 48,
+      "purpose": "Working capital",
+      "employment": "Self-employed"
+    },
+    {
+      "id": "LA-2024-0024",
+      "applicantName": "Kavya Reddy",
+      "loanType": "Personal",
+      "amount": 520000,
+      "status": "Approved",
+      "appliedDate": "2024-08-09",
+      "creditScore": 790,
+      "assignedTo": "Rahul Menon",
+      "remarks": "Cleared with the standard conditions.",
+      "city": "Hyderabad",
+      "phone": "9908012267",
+      "tenureMonths": 36,
+      "purpose": "Medical treatment",
+      "employment": "Salaried"
+    },
+    {
+      "id": "LA-2024-0052",
+      "applicantName": "Thomas George",
+      "loanType": "Home",
+      "amount": 3800000,
+      "status": "Pending",
+      "appliedDate": "2024-11-27",
+      "creditScore": 749,
+      "assignedTo": "Sneha Iyer",
+      "remarks": "Banking program. Six-month statement is due.",
+      "city": "Kochi",
+      "phone": "9847015530",
+      "tenureMonths": 216,
+      "purpose": "Home improvement",
+      "employment": "Self-employed"
+    }
+  ],
+  "leads": [
+    {
+      "id": "DMI6372NX3",
+      "name": "Malabar Mobility",
+      "leadId": "DMI6372NX3",
+      "createdOn": "2025-06-18",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI8574ZB1",
+      "name": "Finverge Ventures",
+      "leadId": "DMI8574ZB1",
+      "createdOn": "2025-02-15",
+      "status": "Active",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI5789CE5",
+      "name": "Terai Textiles",
+      "leadId": "DMI5789CE5",
+      "createdOn": "2025-05-22",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI1899FX7",
+      "name": "Meridian Ventures",
+      "leadId": "DMI1899FX7",
+      "createdOn": "2025-05-28",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI1617MS4",
+      "name": "Tatsam Logistics",
+      "leadId": "DMI1617MS4",
+      "createdOn": "2025-04-17",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI3688NP6",
+      "name": "NiroGenix Systems",
+      "leadId": "DMI3688NP6",
+      "createdOn": "2025-02-09",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI1252EY3",
+      "name": "CredoraX Logistics",
+      "leadId": "DMI1252EY3",
+      "createdOn": "2025-03-18",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI5726QJ8",
+      "name": "Tatsam Solutions",
+      "leadId": "DMI5726QJ8",
+      "createdOn": "2025-03-01",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI9854ZH6",
+      "name": "Suryoday Health",
+      "leadId": "DMI9854ZH6",
+      "createdOn": "2025-03-27",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI3347QC5",
+      "name": "Awadh Textiles",
+      "leadId": "DMI3347QC5",
+      "createdOn": "2025-05-17",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI6518GM2",
+      "name": "Kutchline Digital",
+      "leadId": "DMI6518GM2",
+      "createdOn": "2025-06-12",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI7394JL3",
+      "name": "NiroGenix Solutions",
+      "leadId": "DMI7394JL3",
+      "createdOn": "2025-04-09",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI3323JZ8",
+      "name": "NiroGenix Foods",
+      "leadId": "DMI3323JZ8",
+      "createdOn": "2025-03-06",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI3862PG7",
+      "name": "Coromandel Labs",
+      "leadId": "DMI3862PG7",
+      "createdOn": "2025-01-13",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI9846WP3",
+      "name": "Aayati Solutions",
+      "leadId": "DMI9846WP3",
+      "createdOn": "2025-05-11",
+      "status": "Active",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI9720SN2",
+      "name": "Nilgiri Foods",
+      "leadId": "DMI9720SN2",
+      "createdOn": "2025-06-24",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI2191AH7",
+      "name": "Aayati Foods",
+      "leadId": "DMI2191AH7",
+      "createdOn": "2025-06-06",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI0948EV7",
+      "name": "NiroGenix Mobility",
+      "leadId": "DMI0948EV7",
+      "createdOn": "2025-03-17",
+      "status": "Active",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI2304HT2",
+      "name": "Kutchline Mobility",
+      "leadId": "DMI2304HT2",
+      "createdOn": "2025-05-17",
+      "status": "Active",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI0414FR5",
+      "name": "Marwar Labs",
+      "leadId": "DMI0414FR5",
+      "createdOn": "2025-05-08",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI5199JD8",
+      "name": "Meridian Logistics",
+      "leadId": "DMI5199JD8",
+      "createdOn": "2025-05-20",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI1471WP7",
+      "name": "Godavari Systems",
+      "leadId": "DMI1471WP7",
+      "createdOn": "2025-01-30",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI6611NF2",
+      "name": "Finverge Textiles",
+      "leadId": "DMI6611NF2",
+      "createdOn": "2025-06-16",
+      "status": "Active",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI9191HL5",
+      "name": "Deccan Textiles",
+      "leadId": "DMI9191HL5",
+      "createdOn": "2025-03-17",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI3772EB3",
+      "name": "Vridhi Ventures",
+      "leadId": "DMI3772EB3",
+      "createdOn": "2025-03-04",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI4653WY5",
+      "name": "Malabar Health",
+      "leadId": "DMI4653WY5",
+      "createdOn": "2025-03-03",
+      "status": "Active",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI7478QS7",
+      "name": "CredoraX Textiles",
+      "leadId": "DMI7478QS7",
+      "createdOn": "2025-05-17",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI2368AH1",
+      "name": "Godavari Digital",
+      "leadId": "DMI2368AH1",
+      "createdOn": "2025-02-01",
+      "status": "Active",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI5577UU2",
+      "name": "Oaklane Systems",
+      "leadId": "DMI5577UU2",
+      "createdOn": "2025-01-31",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI8663CS7",
+      "name": "BharatNest Mobility",
+      "leadId": "DMI8663CS7",
+      "createdOn": "2025-04-16",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI2720BA8",
+      "name": "Doonhill Foods",
+      "leadId": "DMI2720BA8",
+      "createdOn": "2025-03-23",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI1626XD9",
+      "name": "Meridian Health",
+      "leadId": "DMI1626XD9",
+      "createdOn": "2025-06-17",
+      "status": "Pending",
+      "stage": "pending-submission"
+    },
+    {
+      "id": "DMI1938WK2",
+      "name": "Finverge Labs",
+      "leadId": "DMI1938WK2",
+      "createdOn": "2025-07-06",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI9283KWJ",
+      "name": "Zentora Tech",
+      "leadId": "DMI9283KWJ",
+      "createdOn": "2025-07-05",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI4410HT3",
+      "name": "CredoraX Solutions",
+      "leadId": "DMI4410HT3",
+      "createdOn": "2025-07-05",
+      "status": "Rejected",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI7721QM8",
+      "name": "BharatNest Ventures",
+      "leadId": "DMI7721QM8",
+      "createdOn": "2025-07-05",
+      "status": "Disbursed",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI3304LP2",
+      "name": "NiroGenix Health",
+      "leadId": "DMI3304LP2",
+      "createdOn": "2025-07-05",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI6159RD7",
+      "name": "YantraGrid Systems",
+      "leadId": "DMI6159RD7",
+      "createdOn": "2025-07-05",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI2846NB1",
+      "name": "Aayati Digital",
+      "leadId": "DMI2846NB1",
+      "createdOn": "2025-07-05",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI5072YC4",
+      "name": "Vridhi AI Pvt Ltd",
+      "leadId": "DMI5072YC4",
+      "createdOn": "2025-07-05",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI8635SF9",
+      "name": "Tatsam Mobility",
+      "leadId": "DMI8635SF9",
+      "createdOn": "2025-07-05",
+      "status": "Disbursed",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI0670MM6",
+      "name": "YantraGrid Digital",
+      "leadId": "DMI0670MM6",
+      "createdOn": "2025-06-19",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI6521BP7",
+      "name": "Indusbridge Systems",
+      "leadId": "DMI6521BP7",
+      "createdOn": "2025-03-05",
+      "status": "Rejected",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI9987ER2",
+      "name": "Vridhi Solutions",
+      "leadId": "DMI9987ER2",
+      "createdOn": "2025-01-26",
+      "status": "Rejected",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI5154BL8",
+      "name": "Godavari Textiles",
+      "leadId": "DMI5154BL8",
+      "createdOn": "2025-05-05",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI1215FV1",
+      "name": "Deccan Ventures",
+      "leadId": "DMI1215FV1",
+      "createdOn": "2025-04-06",
+      "status": "Disbursed",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI7299MH6",
+      "name": "Oaklane Health",
+      "leadId": "DMI7299MH6",
+      "createdOn": "2025-01-25",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI1850UJ0",
+      "name": "NiroGenix Labs",
+      "leadId": "DMI1850UJ0",
+      "createdOn": "2025-03-22",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI0803FR4",
+      "name": "Aayati Logistics",
+      "leadId": "DMI0803FR4",
+      "createdOn": "2025-02-18",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI6426VH3",
+      "name": "Oaklane Logistics",
+      "leadId": "DMI6426VH3",
+      "createdOn": "2025-03-13",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI4410QX3",
+      "name": "Vridhi Mobility",
+      "leadId": "DMI4410QX3",
+      "createdOn": "2025-06-23",
+      "status": "Disbursed",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI5827BJ8",
+      "name": "Doonhill Solutions",
+      "leadId": "DMI5827BJ8",
+      "createdOn": "2025-03-26",
+      "status": "Disbursed",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI9996VP8",
+      "name": "Finverge Health",
+      "leadId": "DMI9996VP8",
+      "createdOn": "2025-05-20",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI6052XH5",
+      "name": "Northline Logistics",
+      "leadId": "DMI6052XH5",
+      "createdOn": "2025-02-25",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI3577VR9",
+      "name": "Malabar Systems",
+      "leadId": "DMI3577VR9",
+      "createdOn": "2025-03-02",
+      "status": "Rejected",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI0357VC8",
+      "name": "Zentora Logistics",
+      "leadId": "DMI0357VC8",
+      "createdOn": "2025-01-16",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI7149QU2",
+      "name": "CredoraX Foods",
+      "leadId": "DMI7149QU2",
+      "createdOn": "2025-03-25",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI4790EB4",
+      "name": "Tatsam Labs",
+      "leadId": "DMI4790EB4",
+      "createdOn": "2025-06-24",
+      "status": "Disbursed",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI4935ZE6",
+      "name": "Deccan Health",
+      "leadId": "DMI4935ZE6",
+      "createdOn": "2025-06-14",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI2891XW5",
+      "name": "Malabar Solutions",
+      "leadId": "DMI2891XW5",
+      "createdOn": "2025-06-03",
+      "status": "Disbursed",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI2594WC2",
+      "name": "Godavari Foods",
+      "leadId": "DMI2594WC2",
+      "createdOn": "2025-03-11",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI9458VH0",
+      "name": "Godavari Mobility",
+      "leadId": "DMI9458VH0",
+      "createdOn": "2025-04-09",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI9790SR3",
+      "name": "Malabar Digital",
+      "leadId": "DMI9790SR3",
+      "createdOn": "2025-02-09",
+      "status": "Disbursed",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI7824KU8",
+      "name": "Zentora Ventures",
+      "leadId": "DMI7824KU8",
+      "createdOn": "2025-02-02",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI3362ED3",
+      "name": "Meridian Solutions",
+      "leadId": "DMI3362ED3",
+      "createdOn": "2025-02-01",
+      "status": "Pending",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI7876ZB7",
+      "name": "Kutchline Solutions",
+      "leadId": "DMI7876ZB7",
+      "createdOn": "2025-02-11",
+      "status": "Disbursed",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI4495YR7",
+      "name": "Terai Mobility",
+      "leadId": "DMI4495YR7",
+      "createdOn": "2025-03-28",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI6508DG6",
+      "name": "Suryoday Mobility",
+      "leadId": "DMI6508DG6",
+      "createdOn": "2025-03-03",
+      "status": "Active",
+      "stage": "lead-submitted"
+    },
+    {
+      "id": "DMI6328XR4",
+      "name": "Suryoday Labs",
+      "leadId": "DMI6328XR4",
+      "createdOn": "2025-04-21",
+      "status": "Pending",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI6903SR4",
+      "name": "Vridhi Logistics",
+      "leadId": "DMI6903SR4",
+      "createdOn": "2025-05-20",
+      "status": "Rejected",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI2939KY6",
+      "name": "Aravali Solutions",
+      "leadId": "DMI2939KY6",
+      "createdOn": "2025-04-15",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI6220RC1",
+      "name": "Sahyadri Logistics",
+      "leadId": "DMI6220RC1",
+      "createdOn": "2025-04-05",
+      "status": "Pending",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI3878SD9",
+      "name": "Indusbridge Labs",
+      "leadId": "DMI3878SD9",
+      "createdOn": "2025-02-24",
+      "status": "Rejected",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI5338SW9",
+      "name": "Sahyadri Ventures",
+      "leadId": "DMI5338SW9",
+      "createdOn": "2025-01-28",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI0931HF1",
+      "name": "Northline Digital",
+      "leadId": "DMI0931HF1",
+      "createdOn": "2025-01-31",
+      "status": "Pending",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI9594ST1",
+      "name": "BharatNest Textiles",
+      "leadId": "DMI9594ST1",
+      "createdOn": "2025-03-31",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI4119ZR7",
+      "name": "Suryoday Ventures",
+      "leadId": "DMI4119ZR7",
+      "createdOn": "2025-05-21",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI9461LY8",
+      "name": "Pinnacle Mobility",
+      "leadId": "DMI9461LY8",
+      "createdOn": "2025-01-21",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI3916CV3",
+      "name": "Zentora Textiles",
+      "leadId": "DMI3916CV3",
+      "createdOn": "2025-05-30",
+      "status": "Disbursed",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI8204PR3",
+      "name": "Marwar Logistics",
+      "leadId": "DMI8204PR3",
+      "createdOn": "2025-06-06",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI9858KR3",
+      "name": "Suryoday Foods",
+      "leadId": "DMI9858KR3",
+      "createdOn": "2025-03-25",
+      "status": "Disbursed",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI8711GL1",
+      "name": "Malwa Systems",
+      "leadId": "DMI8711GL1",
+      "createdOn": "2025-02-18",
+      "status": "Pending",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI8115NP8",
+      "name": "Finverge Systems",
+      "leadId": "DMI8115NP8",
+      "createdOn": "2025-05-07",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI4352BH1",
+      "name": "Marwar Digital",
+      "leadId": "DMI4352BH1",
+      "createdOn": "2025-06-01",
+      "status": "Disbursed",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI3837AQ8",
+      "name": "Konkan Health",
+      "leadId": "DMI3837AQ8",
+      "createdOn": "2025-01-29",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI4301UN3",
+      "name": "Northline Health",
+      "leadId": "DMI4301UN3",
+      "createdOn": "2025-02-11",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI5446ES6",
+      "name": "Finverge Foods",
+      "leadId": "DMI5446ES6",
+      "createdOn": "2025-05-17",
+      "status": "Pending",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI4779NV6",
+      "name": "YantraGrid Textiles",
+      "leadId": "DMI4779NV6",
+      "createdOn": "2025-02-24",
+      "status": "Disbursed",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI9524KP7",
+      "name": "Kaveri Textiles",
+      "leadId": "DMI9524KP7",
+      "createdOn": "2025-06-24",
+      "status": "Disbursed",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI4449KH5",
+      "name": "Doonhill Digital",
+      "leadId": "DMI4449KH5",
+      "createdOn": "2025-05-25",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI1494WY7",
+      "name": "Malabar Textiles",
+      "leadId": "DMI1494WY7",
+      "createdOn": "2025-05-12",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI7856KD8",
+      "name": "Konkan Logistics",
+      "leadId": "DMI7856KD8",
+      "createdOn": "2025-02-22",
+      "status": "Disbursed",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI5395EF9",
+      "name": "Zentora Digital",
+      "leadId": "DMI5395EF9",
+      "createdOn": "2025-03-05",
+      "status": "Disbursed",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI0802EV7",
+      "name": "Northline Foods",
+      "leadId": "DMI0802EV7",
+      "createdOn": "2025-01-28",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI8648JP6",
+      "name": "Kaveri Ventures",
+      "leadId": "DMI8648JP6",
+      "createdOn": "2025-01-29",
+      "status": "Pending",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI3537AB8",
+      "name": "Nilgiri Systems",
+      "leadId": "DMI3537AB8",
+      "createdOn": "2025-01-15",
+      "status": "Active",
+      "stage": "declupe-pass"
+    },
+    {
+      "id": "DMI7942JS3",
+      "name": "Malwa Textiles",
+      "leadId": "DMI7942JS3",
+      "createdOn": "2025-02-01",
+      "status": "Active",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI0857UC3",
+      "name": "Doonhill Textiles",
+      "leadId": "DMI0857UC3",
+      "createdOn": "2025-02-11",
+      "status": "Pending",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI3551WZ7",
+      "name": "Marwar Textiles",
+      "leadId": "DMI3551WZ7",
+      "createdOn": "2025-06-01",
+      "status": "Pending",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI0360YJ5",
+      "name": "Finverge Mobility",
+      "leadId": "DMI0360YJ5",
+      "createdOn": "2025-06-03",
+      "status": "Disbursed",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI1040VM5",
+      "name": "Deccan Foods",
+      "leadId": "DMI1040VM5",
+      "createdOn": "2025-05-01",
+      "status": "Rejected",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI9400UG1",
+      "name": "Kaveri Logistics",
+      "leadId": "DMI9400UG1",
+      "createdOn": "2025-03-10",
+      "status": "Pending",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI3966PK0",
+      "name": "Aravali Health",
+      "leadId": "DMI3966PK0",
+      "createdOn": "2025-05-07",
+      "status": "Pending",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI9063VF1",
+      "name": "Pinnacle Systems",
+      "leadId": "DMI9063VF1",
+      "createdOn": "2025-05-24",
+      "status": "Rejected",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI9798GY8",
+      "name": "BharatNest Solutions",
+      "leadId": "DMI9798GY8",
+      "createdOn": "2025-05-10",
+      "status": "Rejected",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI7981YT5",
+      "name": "YantraGrid Mobility",
+      "leadId": "DMI7981YT5",
+      "createdOn": "2025-04-22",
+      "status": "Pending",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI5436VG2",
+      "name": "Finverge Logistics",
+      "leadId": "DMI5436VG2",
+      "createdOn": "2025-05-20",
+      "status": "Active",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI5908SH6",
+      "name": "Konkan Solutions",
+      "leadId": "DMI5908SH6",
+      "createdOn": "2025-02-25",
+      "status": "Active",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI3787CB1",
+      "name": "Malwa Ventures",
+      "leadId": "DMI3787CB1",
+      "createdOn": "2025-05-31",
+      "status": "Active",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI1595QP3",
+      "name": "Terai Systems",
+      "leadId": "DMI1595QP3",
+      "createdOn": "2025-01-29",
+      "status": "Disbursed",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI3245JA5",
+      "name": "NiroGenix Textiles",
+      "leadId": "DMI3245JA5",
+      "createdOn": "2025-03-15",
+      "status": "Disbursed",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI4853XY2",
+      "name": "CredoraX Digital",
+      "leadId": "DMI4853XY2",
+      "createdOn": "2025-05-16",
+      "status": "Rejected",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI0135HE2",
+      "name": "Deccan Systems",
+      "leadId": "DMI0135HE2",
+      "createdOn": "2025-03-29",
+      "status": "Active",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI2808TH7",
+      "name": "Aravali Textiles",
+      "leadId": "DMI2808TH7",
+      "createdOn": "2025-05-01",
+      "status": "Disbursed",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI8932RX1",
+      "name": "Awadh Logistics",
+      "leadId": "DMI8932RX1",
+      "createdOn": "2025-02-16",
+      "status": "Pending",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI3036CY7",
+      "name": "BharatNest Foods",
+      "leadId": "DMI3036CY7",
+      "createdOn": "2025-05-22",
+      "status": "Rejected",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI2284WV3",
+      "name": "Northline Systems",
+      "leadId": "DMI2284WV3",
+      "createdOn": "2025-02-11",
+      "status": "Disbursed",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI8619EJ6",
+      "name": "Meridian Digital",
+      "leadId": "DMI8619EJ6",
+      "createdOn": "2025-03-25",
+      "status": "Pending",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI9410ZA5",
+      "name": "Oaklane Ventures",
+      "leadId": "DMI9410ZA5",
+      "createdOn": "2025-02-04",
+      "status": "Active",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI4604NH0",
+      "name": "Deccan Solutions",
+      "leadId": "DMI4604NH0",
+      "createdOn": "2025-02-01",
+      "status": "Active",
+      "stage": "decision-trigger"
+    },
+    {
+      "id": "DMI0420YP0",
+      "name": "Sahyadri Mobility",
+      "leadId": "DMI0420YP0",
+      "createdOn": "2025-06-10",
+      "status": "Rejected",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI1118RA1",
+      "name": "Konkan Ventures",
+      "leadId": "DMI1118RA1",
+      "createdOn": "2025-06-02",
+      "status": "Disbursed",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI9921CY2",
+      "name": "Aayati Mobility",
+      "leadId": "DMI9921CY2",
+      "createdOn": "2025-03-04",
+      "status": "Disbursed",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI3086HU8",
+      "name": "Coromandel Textiles",
+      "leadId": "DMI3086HU8",
+      "createdOn": "2025-06-21",
+      "status": "Pending",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI7355MK4",
+      "name": "Kutchline Labs",
+      "leadId": "DMI7355MK4",
+      "createdOn": "2025-06-15",
+      "status": "Pending",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI9347AU0",
+      "name": "Malwa Health",
+      "leadId": "DMI9347AU0",
+      "createdOn": "2025-05-24",
+      "status": "Rejected",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI7868EE9",
+      "name": "Indusbridge Health",
+      "leadId": "DMI7868EE9",
+      "createdOn": "2025-01-27",
+      "status": "Pending",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI9071QS2",
+      "name": "Indusbridge Ventures",
+      "leadId": "DMI9071QS2",
+      "createdOn": "2025-01-29",
+      "status": "Active",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI7928UP8",
+      "name": "Sahyadri Systems",
+      "leadId": "DMI7928UP8",
+      "createdOn": "2025-02-12",
+      "status": "Rejected",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI6261VH4",
+      "name": "Indusbridge Solutions",
+      "leadId": "DMI6261VH4",
+      "createdOn": "2025-03-15",
+      "status": "Pending",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI4207TR6",
+      "name": "Godavari Labs",
+      "leadId": "DMI4207TR6",
+      "createdOn": "2025-02-25",
+      "status": "Disbursed",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI8790WF4",
+      "name": "Suryoday Systems",
+      "leadId": "DMI8790WF4",
+      "createdOn": "2025-03-31",
+      "status": "Pending",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI8121VP0",
+      "name": "Pinnacle Ventures",
+      "leadId": "DMI8121VP0",
+      "createdOn": "2025-01-25",
+      "status": "Disbursed",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI8098PC0",
+      "name": "Sahyadri Health",
+      "leadId": "DMI8098PC0",
+      "createdOn": "2025-04-08",
+      "status": "Disbursed",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI1685UM0",
+      "name": "Oaklane Labs",
+      "leadId": "DMI1685UM0",
+      "createdOn": "2025-05-06",
+      "status": "Active",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI6382WG6",
+      "name": "Deccan Digital",
+      "leadId": "DMI6382WG6",
+      "createdOn": "2025-05-01",
+      "status": "Disbursed",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI7635HW7",
+      "name": "BharatNest Digital",
+      "leadId": "DMI7635HW7",
+      "createdOn": "2025-06-08",
+      "status": "Disbursed",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI5349VM9",
+      "name": "Godavari Ventures",
+      "leadId": "DMI5349VM9",
+      "createdOn": "2025-05-13",
+      "status": "Active",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI4041EQ2",
+      "name": "Malabar Ventures",
+      "leadId": "DMI4041EQ2",
+      "createdOn": "2025-02-14",
+      "status": "Active",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI6578JQ3",
+      "name": "Vridhi Health",
+      "leadId": "DMI6578JQ3",
+      "createdOn": "2025-05-12",
+      "status": "Disbursed",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI2427PG2",
+      "name": "Terai Solutions",
+      "leadId": "DMI2427PG2",
+      "createdOn": "2025-05-14",
+      "status": "Pending",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI4901SQ5",
+      "name": "NiroGenix Logistics",
+      "leadId": "DMI4901SQ5",
+      "createdOn": "2025-04-07",
+      "status": "Rejected",
+      "stage": "decision-approved"
+    },
+    {
+      "id": "DMI6516HT3",
+      "name": "CredoraX Ventures",
+      "leadId": "DMI6516HT3",
+      "createdOn": "2025-02-09",
+      "status": "Rejected",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI3703PA7",
+      "name": "Malwa Logistics",
+      "leadId": "DMI3703PA7",
+      "createdOn": "2025-03-24",
+      "status": "Active",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI9792BZ9",
+      "name": "Northline Ventures",
+      "leadId": "DMI9792BZ9",
+      "createdOn": "2025-02-01",
+      "status": "Pending",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI7602JX7",
+      "name": "Meridian Textiles",
+      "leadId": "DMI7602JX7",
+      "createdOn": "2025-04-05",
+      "status": "Active",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI5943FV1",
+      "name": "Sahyadri Labs",
+      "leadId": "DMI5943FV1",
+      "createdOn": "2025-04-07",
+      "status": "Active",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI7979ZE1",
+      "name": "Tatsam Foods",
+      "leadId": "DMI7979ZE1",
+      "createdOn": "2025-02-12",
+      "status": "Disbursed",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI4403UX3",
+      "name": "Meridian Mobility",
+      "leadId": "DMI4403UX3",
+      "createdOn": "2025-03-03",
+      "status": "Rejected",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI9787AJ2",
+      "name": "Pinnacle Health",
+      "leadId": "DMI9787AJ2",
+      "createdOn": "2025-04-27",
+      "status": "Pending",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI3898FS5",
+      "name": "Coromandel Health",
+      "leadId": "DMI3898FS5",
+      "createdOn": "2025-03-07",
+      "status": "Rejected",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI2404EH0",
+      "name": "Marwar Mobility",
+      "leadId": "DMI2404EH0",
+      "createdOn": "2025-01-08",
+      "status": "Active",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI9562EC7",
+      "name": "Malabar Labs",
+      "leadId": "DMI9562EC7",
+      "createdOn": "2025-01-09",
+      "status": "Pending",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI2770BX1",
+      "name": "Konkan Textiles",
+      "leadId": "DMI2770BX1",
+      "createdOn": "2025-03-10",
+      "status": "Disbursed",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI8978CW0",
+      "name": "Coromandel Digital",
+      "leadId": "DMI8978CW0",
+      "createdOn": "2025-02-06",
+      "status": "Disbursed",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI9312BA7",
+      "name": "Godavari Logistics",
+      "leadId": "DMI9312BA7",
+      "createdOn": "2025-01-31",
+      "status": "Pending",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI9418AF4",
+      "name": "YantraGrid Solutions",
+      "leadId": "DMI9418AF4",
+      "createdOn": "2025-01-17",
+      "status": "Active",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI1861RR0",
+      "name": "Kaveri Labs",
+      "leadId": "DMI1861RR0",
+      "createdOn": "2025-06-12",
+      "status": "Disbursed",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI2175ZR1",
+      "name": "Coromandel Solutions",
+      "leadId": "DMI2175ZR1",
+      "createdOn": "2025-06-20",
+      "status": "Disbursed",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI5653DW3",
+      "name": "Terai Foods",
+      "leadId": "DMI5653DW3",
+      "createdOn": "2025-05-01",
+      "status": "Rejected",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI8251WY7",
+      "name": "Pinnacle Labs",
+      "leadId": "DMI8251WY7",
+      "createdOn": "2025-06-22",
+      "status": "Pending",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI9907TS5",
+      "name": "Aravali Systems",
+      "leadId": "DMI9907TS5",
+      "createdOn": "2025-05-29",
+      "status": "Rejected",
+      "stage": "offer-accepted"
+    },
+    {
+      "id": "DMI4691DG3",
+      "name": "Malabar Foods",
+      "leadId": "DMI4691DG3",
+      "createdOn": "2025-04-02",
+      "status": "Pending",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI2238QP2",
+      "name": "Indusbridge Digital",
+      "leadId": "DMI2238QP2",
+      "createdOn": "2025-05-29",
+      "status": "Active",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI4081PF2",
+      "name": "Meridian Labs",
+      "leadId": "DMI4081PF2",
+      "createdOn": "2025-02-21",
+      "status": "Active",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI8377JS6",
+      "name": "Indusbridge Foods",
+      "leadId": "DMI8377JS6",
+      "createdOn": "2025-05-30",
+      "status": "Disbursed",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI2716WB1",
+      "name": "Vridhi Systems",
+      "leadId": "DMI2716WB1",
+      "createdOn": "2025-01-25",
+      "status": "Disbursed",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI1782NY2",
+      "name": "BharatNest Logistics",
+      "leadId": "DMI1782NY2",
+      "createdOn": "2025-03-08",
+      "status": "Disbursed",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI4221ZP2",
+      "name": "Indusbridge Logistics",
+      "leadId": "DMI4221ZP2",
+      "createdOn": "2025-02-15",
+      "status": "Pending",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI0054PU9",
+      "name": "Suryoday Textiles",
+      "leadId": "DMI0054PU9",
+      "createdOn": "2025-05-26",
+      "status": "Pending",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI0220VT1",
+      "name": "Meridian Systems",
+      "leadId": "DMI0220VT1",
+      "createdOn": "2025-05-14",
+      "status": "Disbursed",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI3452EV7",
+      "name": "Finverge Digital",
+      "leadId": "DMI3452EV7",
+      "createdOn": "2025-04-14",
+      "status": "Pending",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI8091HH0",
+      "name": "Coromandel Mobility",
+      "leadId": "DMI8091HH0",
+      "createdOn": "2025-03-30",
+      "status": "Disbursed",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI2976EZ4",
+      "name": "Aayati Textiles",
+      "leadId": "DMI2976EZ4",
+      "createdOn": "2025-04-24",
+      "status": "Active",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI0635LD5",
+      "name": "Awadh Systems",
+      "leadId": "DMI0635LD5",
+      "createdOn": "2025-04-03",
+      "status": "Rejected",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI0960CT8",
+      "name": "Konkan Digital",
+      "leadId": "DMI0960CT8",
+      "createdOn": "2025-03-17",
+      "status": "Pending",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI0719DS5",
+      "name": "NiroGenix Ventures",
+      "leadId": "DMI0719DS5",
+      "createdOn": "2025-03-12",
+      "status": "Active",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI4629HQ3",
+      "name": "Terai Ventures",
+      "leadId": "DMI4629HQ3",
+      "createdOn": "2025-03-06",
+      "status": "Pending",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI0150YR2",
+      "name": "Awadh Foods",
+      "leadId": "DMI0150YR2",
+      "createdOn": "2025-05-17",
+      "status": "Rejected",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI7124HR1",
+      "name": "Finverge Solutions",
+      "leadId": "DMI7124HR1",
+      "createdOn": "2025-01-31",
+      "status": "Rejected",
+      "stage": "kyc-approved"
+    },
+    {
+      "id": "DMI3691BZ7",
+      "name": "Kaveri Solutions",
+      "leadId": "DMI3691BZ7",
+      "createdOn": "2025-05-18",
+      "status": "Active",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI2858JL9",
+      "name": "YantraGrid Foods",
+      "leadId": "DMI2858JL9",
+      "createdOn": "2025-02-08",
+      "status": "Disbursed",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI0717VR9",
+      "name": "Malwa Foods",
+      "leadId": "DMI0717VR9",
+      "createdOn": "2025-04-26",
+      "status": "Active",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI2206PH1",
+      "name": "Vridhi Digital",
+      "leadId": "DMI2206PH1",
+      "createdOn": "2025-01-21",
+      "status": "Disbursed",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI2378GB9",
+      "name": "Kaveri Foods",
+      "leadId": "DMI2378GB9",
+      "createdOn": "2025-02-09",
+      "status": "Pending",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI0292TZ5",
+      "name": "CredoraX Mobility",
+      "leadId": "DMI0292TZ5",
+      "createdOn": "2025-06-07",
+      "status": "Active",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI2291HM3",
+      "name": "BharatNest Labs",
+      "leadId": "DMI2291HM3",
+      "createdOn": "2025-01-31",
+      "status": "Disbursed",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI2982TE3",
+      "name": "Zentora Labs",
+      "leadId": "DMI2982TE3",
+      "createdOn": "2025-06-18",
+      "status": "Pending",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI9698CP7",
+      "name": "Zentora Systems",
+      "leadId": "DMI9698CP7",
+      "createdOn": "2025-06-16",
+      "status": "Active",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI7750LJ0",
+      "name": "Nilgiri Health",
+      "leadId": "DMI7750LJ0",
+      "createdOn": "2025-04-07",
+      "status": "Active",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI0564PV1",
+      "name": "Doonhill Health",
+      "leadId": "DMI0564PV1",
+      "createdOn": "2025-02-16",
+      "status": "Pending",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI0807RH6",
+      "name": "Nilgiri Logistics",
+      "leadId": "DMI0807RH6",
+      "createdOn": "2025-02-27",
+      "status": "Pending",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI0373TA5",
+      "name": "Awadh Labs",
+      "leadId": "DMI0373TA5",
+      "createdOn": "2025-04-07",
+      "status": "Pending",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI1607WL7",
+      "name": "Suryoday Logistics",
+      "leadId": "DMI1607WL7",
+      "createdOn": "2025-05-31",
+      "status": "Pending",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI3648AY2",
+      "name": "Vridhi Textiles",
+      "leadId": "DMI3648AY2",
+      "createdOn": "2025-06-04",
+      "status": "Pending",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI5475KJ4",
+      "name": "Nilgiri Digital",
+      "leadId": "DMI5475KJ4",
+      "createdOn": "2025-03-18",
+      "status": "Active",
+      "stage": "mandate-registered"
+    },
+    {
+      "id": "DMI1351KV6",
+      "name": "Nilgiri Textiles",
+      "leadId": "DMI1351KV6",
+      "createdOn": "2025-02-08",
+      "status": "Disbursed",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI1687DH5",
+      "name": "Kutchline Foods",
+      "leadId": "DMI1687DH5",
+      "createdOn": "2025-05-25",
+      "status": "Active",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI8109YS9",
+      "name": "Nilgiri Solutions",
+      "leadId": "DMI8109YS9",
+      "createdOn": "2025-06-07",
+      "status": "Active",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI1936WB1",
+      "name": "Awadh Solutions",
+      "leadId": "DMI1936WB1",
+      "createdOn": "2025-05-10",
+      "status": "Rejected",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI9636BC7",
+      "name": "Aravali Mobility",
+      "leadId": "DMI9636BC7",
+      "createdOn": "2025-05-13",
+      "status": "Active",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI4422KW6",
+      "name": "CredoraX Systems",
+      "leadId": "DMI4422KW6",
+      "createdOn": "2025-04-17",
+      "status": "Active",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI2059DB9",
+      "name": "Terai Digital",
+      "leadId": "DMI2059DB9",
+      "createdOn": "2025-03-06",
+      "status": "Pending",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI0157QC6",
+      "name": "Marwar Health",
+      "leadId": "DMI0157QC6",
+      "createdOn": "2025-02-08",
+      "status": "Disbursed",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI0164JB5",
+      "name": "Konkan Foods",
+      "leadId": "DMI0164JB5",
+      "createdOn": "2025-04-12",
+      "status": "Pending",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI4399PP6",
+      "name": "Tatsam Textiles",
+      "leadId": "DMI4399PP6",
+      "createdOn": "2025-01-25",
+      "status": "Pending",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI8324ST3",
+      "name": "Coromandel Ventures",
+      "leadId": "DMI8324ST3",
+      "createdOn": "2025-03-13",
+      "status": "Disbursed",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI5963ZT9",
+      "name": "Northline Textiles",
+      "leadId": "DMI5963ZT9",
+      "createdOn": "2025-02-28",
+      "status": "Active",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI7587HJ7",
+      "name": "Northline Mobility",
+      "leadId": "DMI7587HJ7",
+      "createdOn": "2025-03-10",
+      "status": "Pending",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI5987EK6",
+      "name": "Tatsam Digital",
+      "leadId": "DMI5987EK6",
+      "createdOn": "2025-02-05",
+      "status": "Pending",
+      "stage": "agreement-signed"
+    },
+    {
+      "id": "DMI2981BB5",
+      "name": "Marwar Systems",
+      "leadId": "DMI2981BB5",
+      "createdOn": "2025-05-28",
+      "status": "Disbursed",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI4251RN8",
+      "name": "Oaklane Solutions",
+      "leadId": "DMI4251RN8",
+      "createdOn": "2025-01-28",
+      "status": "Disbursed",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI0409AF6",
+      "name": "Terai Health",
+      "leadId": "DMI0409AF6",
+      "createdOn": "2025-02-06",
+      "status": "Disbursed",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI3242QG5",
+      "name": "Konkan Mobility",
+      "leadId": "DMI3242QG5",
+      "createdOn": "2025-03-23",
+      "status": "Pending",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI3044YY9",
+      "name": "Pinnacle Solutions",
+      "leadId": "DMI3044YY9",
+      "createdOn": "2025-04-27",
+      "status": "Active",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI7725MK4",
+      "name": "Zentora Foods",
+      "leadId": "DMI7725MK4",
+      "createdOn": "2025-05-26",
+      "status": "Pending",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI5888PK5",
+      "name": "BharatNest Health",
+      "leadId": "DMI5888PK5",
+      "createdOn": "2025-05-21",
+      "status": "Active",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI3997MU1",
+      "name": "Terai Logistics",
+      "leadId": "DMI3997MU1",
+      "createdOn": "2025-05-26",
+      "status": "Pending",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI2126EH9",
+      "name": "Tatsam Health",
+      "leadId": "DMI2126EH9",
+      "createdOn": "2025-03-31",
+      "status": "Pending",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI2271AS2",
+      "name": "Malabar Logistics",
+      "leadId": "DMI2271AS2",
+      "createdOn": "2025-06-07",
+      "status": "Pending",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI7195ML7",
+      "name": "Meridian Foods",
+      "leadId": "DMI7195ML7",
+      "createdOn": "2025-03-24",
+      "status": "Disbursed",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI4917BA8",
+      "name": "Oaklane Mobility",
+      "leadId": "DMI4917BA8",
+      "createdOn": "2025-04-12",
+      "status": "Active",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI6411NC0",
+      "name": "Godavari Health",
+      "leadId": "DMI6411NC0",
+      "createdOn": "2025-04-24",
+      "status": "Pending",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI1418MZ1",
+      "name": "Godavari Solutions",
+      "leadId": "DMI1418MZ1",
+      "createdOn": "2025-04-04",
+      "status": "Pending",
+      "stage": "agreement-signed-disb"
+    },
+    {
+      "id": "DMI8495RJ0",
+      "name": "Coromandel Systems",
+      "leadId": "DMI8495RJ0",
+      "createdOn": "2025-03-18",
+      "status": "Active",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI8741QM6",
+      "name": "Marwar Solutions",
+      "leadId": "DMI8741QM6",
+      "createdOn": "2025-04-19",
+      "status": "Disbursed",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI2559CN5",
+      "name": "Doonhill Ventures",
+      "leadId": "DMI2559CN5",
+      "createdOn": "2025-06-22",
+      "status": "Disbursed",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI4954WX6",
+      "name": "Kutchline Textiles",
+      "leadId": "DMI4954WX6",
+      "createdOn": "2025-03-11",
+      "status": "Pending",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI9407SA9",
+      "name": "Zentora Solutions",
+      "leadId": "DMI9407SA9",
+      "createdOn": "2025-06-23",
+      "status": "Pending",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI8320HQ0",
+      "name": "Sahyadri Foods",
+      "leadId": "DMI8320HQ0",
+      "createdOn": "2025-06-22",
+      "status": "Disbursed",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI3871TK7",
+      "name": "BharatNest Systems",
+      "leadId": "DMI3871TK7",
+      "createdOn": "2025-03-05",
+      "status": "Pending",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI8407UA1",
+      "name": "Aayati Ventures",
+      "leadId": "DMI8407UA1",
+      "createdOn": "2025-02-20",
+      "status": "Disbursed",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI0886JT0",
+      "name": "Konkan Labs",
+      "leadId": "DMI0886JT0",
+      "createdOn": "2025-05-22",
+      "status": "Disbursed",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI1846WB0",
+      "name": "Doonhill Mobility",
+      "leadId": "DMI1846WB0",
+      "createdOn": "2025-03-15",
+      "status": "Active",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI3907NW1",
+      "name": "Awadh Ventures",
+      "leadId": "DMI3907NW1",
+      "createdOn": "2025-04-19",
+      "status": "Active",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI9836JK1",
+      "name": "Indusbridge Textiles",
+      "leadId": "DMI9836JK1",
+      "createdOn": "2025-05-18",
+      "status": "Rejected",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI1721UQ2",
+      "name": "Coromandel Foods",
+      "leadId": "DMI1721UQ2",
+      "createdOn": "2025-02-23",
+      "status": "Active",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI5563WY3",
+      "name": "Pinnacle Digital",
+      "leadId": "DMI5563WY3",
+      "createdOn": "2025-03-12",
+      "status": "Rejected",
+      "stage": "disbursement-initiated"
+    },
+    {
+      "id": "DMI2000TJ0",
+      "name": "NiroGenix Digital",
+      "leadId": "DMI2000TJ0",
+      "createdOn": "2025-05-02",
+      "status": "Disbursed",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI7173PV5",
+      "name": "YantraGrid Labs",
+      "leadId": "DMI7173PV5",
+      "createdOn": "2025-01-24",
+      "status": "Active",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI1170HF7",
+      "name": "Awadh Health",
+      "leadId": "DMI1170HF7",
+      "createdOn": "2025-02-22",
+      "status": "Disbursed",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI7948VC2",
+      "name": "Indusbridge Mobility",
+      "leadId": "DMI7948VC2",
+      "createdOn": "2025-03-29",
+      "status": "Disbursed",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI9883KM0",
+      "name": "YantraGrid Health",
+      "leadId": "DMI9883KM0",
+      "createdOn": "2025-03-22",
+      "status": "Active",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI1239HR1",
+      "name": "Northline Solutions",
+      "leadId": "DMI1239HR1",
+      "createdOn": "2025-06-22",
+      "status": "Disbursed",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI1814CH5",
+      "name": "Aravali Digital",
+      "leadId": "DMI1814CH5",
+      "createdOn": "2025-01-20",
+      "status": "Disbursed",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI9254XC3",
+      "name": "CredoraX Labs",
+      "leadId": "DMI9254XC3",
+      "createdOn": "2025-01-11",
+      "status": "Disbursed",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI7471VC4",
+      "name": "Vridhi Labs",
+      "leadId": "DMI7471VC4",
+      "createdOn": "2025-04-24",
+      "status": "Disbursed",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI0718QD8",
+      "name": "Oaklane Digital",
+      "leadId": "DMI0718QD8",
+      "createdOn": "2025-02-11",
+      "status": "Disbursed",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI5076NY7",
+      "name": "Kaveri Mobility",
+      "leadId": "DMI5076NY7",
+      "createdOn": "2025-01-25",
+      "status": "Disbursed",
+      "stage": "disbursement"
+    },
+    {
+      "id": "DMI5465LB0",
+      "name": "Aravali Ventures",
+      "leadId": "DMI5465LB0",
+      "createdOn": "2025-03-25",
+      "status": "Disbursed",
+      "stage": "disbursement"
+    }
+  ]
+}

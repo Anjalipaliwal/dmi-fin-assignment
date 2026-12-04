@@ -1,0 +1,18 @@
+<!-- Confirmation dialog. Confirm and Cancel are wired by the screen that opens it. -->
+<div class="backdrop" (click)="dismissed.emit()">
+  <div
+    class="dialog"
+    role="alertdialog"
+    aria-modal="true"
+    aria-labelledby="confirm-title"
+    aria-describedby="confirm-body"
+    (click)="$event.stopPropagation()"
+  >
+    <h2 id="confirm-title">{{ title() }}</h2>
+    <p id="confirm-body">{{ body() }}</p>
+    <div class="actions">
+      <button type="button" class="btn btn-ghost" data-autofocus (click)="dismissed.emit()">Cancel</button>
+      <button type="button" class="btn btn-primary" (click)="confirmed.emit()">{{ confirmLabel() }}</button>
+    </div>
+  </div>
+</div>
